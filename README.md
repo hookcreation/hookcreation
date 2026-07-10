@@ -13,6 +13,10 @@
   <img src="https://img.shields.io/badge/Coming%20Soon-AI%20Developer-8A2BE2?style=for-the-badge" />
 </p>
 
+<p align="center">
+  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdXJjbTN6bmlwN2I4anZheHNyankzNzd0Ynd1azd3aWxwNmtxN291ciZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LqJHbBUZVkn7efDVS2/giphy.gif" width="750"/>
+</p>
+
 ---
 
 ### 🧑‍💻 About Me
