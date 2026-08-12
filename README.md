@@ -78,8 +78,6 @@ I'll soon be starting formal **AI development studies** — the goal is to go de
   <img src="https://img.shields.io/badge/-AI%20Assisted%20Dev-8A2BE2?style=flat-square" />
 </p>
 
-<p><i>✏️ Edit this list to match exactly what DutyBeacon and Mapstratro are built with — I kept it general since you mentioned learning as you go with AI tool support.</i></p>
-
 ---
 
 ### 📊 GitHub Stats
